@@ -1,19 +1,19 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-07 11:57:37 AM (BD Time)",
-    "total_links": 8,
+    "last_updated": "2026-12-08 12:42:51 AM (BD Time)",
+    "total_links": 11,
     "matches": [
         {
             "Category": "Cricket",
-            "Tour/Group name": "T20 League",
-            "match name": "International League T20 ILT20",
-            "Team 1 Name": "International League T20 ILT20",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/international-league-t20-ilt20/logo.webp",
-            "Team 2 Name": "TBD",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-05T14:30:00.000Z",
-            "End time": "2026-12-05T18:00:00.000Z",
+            "Tour/Group name": "BAN vs SA",
+            "match name": "3rd ODI Bangladesh vs South Africa",
+            "Team 1 Name": "Bangladesh",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/bangladesh/logo.webp",
+            "Team 2 Name": "South Africa",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa/logo.webp",
+            "Start time": "2026-12-07T11:30:00.000Z",
+            "End time": "2026-12-07T15:00:00.000Z",
             "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -33,9 +33,9 @@
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "Ten Sports",
+                    "channel_name": "A Sports HD",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=tensp",
+                    "stream_url": "https://playsza.st/player.php?id=asports",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
@@ -47,23 +47,16 @@
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "CricLife 2",
+                    "channel_name": "T Sports HD",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=criclife2",
+                    "stream_url": "https://playsza.st/player.php?id=gtv",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "CricGo 6",
+                    "channel_name": "Sky Cricket",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=cricgo6",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "CricGo 7",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=cricgo7",
+                    "stream_url": "https://playsza.st/player.php?id=crich2",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
@@ -71,15 +64,15 @@
         },
         {
             "Category": "Cricket",
-            "Tour/Group name": "BAN vs SA",
-            "match name": "3rd ODI Bangladesh vs South Africa",
-            "Team 1 Name": "Bangladesh",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/bangladesh/logo.webp",
-            "Team 2 Name": "South Africa",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa/logo.webp",
-            "Start time": "2026-12-07T11:30:00.000Z",
-            "End time": "2026-12-07T15:00:00.000Z",
-            "Status": "UPCOMING",
+            "Tour/Group name": "T20 League",
+            "match name": "International League T20 ILT20",
+            "Team 1 Name": "International League T20 ILT20",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/international-league-t20-ilt20/logo.webp",
+            "Team 2 Name": "TBD",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
+            "Start time": "2026-12-07T14:30:00.000Z",
+            "End time": "2026-12-07T18:00:00.000Z",
+            "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -87,6 +80,34 @@
                     "channel_name": "Channel HD",
                     "channel_language": "English",
                     "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow Xtra",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willowextra",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willowbuzz",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Ten Sports",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=tensp",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "CricLife 2",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=criclife2",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
