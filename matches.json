@@ -1,60 +1,9 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-10 08:18:10 AM (BD Time)",
-    "total_links": 14,
+    "last_updated": "2026-12-11 03:54:28 AM (BD Time)",
+    "total_links": 11,
     "matches": [
-        {
-            "Category": "Cricket",
-            "Tour/Group name": "T20 League",
-            "match name": "International League T20 ILT20",
-            "Team 1 Name": "International League T20 ILT20",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/international-league-t20-ilt20/logo.webp",
-            "Team 2 Name": "TBD",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-07T14:30:00.000Z",
-            "End time": "2026-12-07T18:00:00.000Z",
-            "Status": "LIVE",
-            "referer": "https://crichd.top/",
-            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Channels": [
-                {
-                    "channel_name": "Channel HD",
-                    "channel_language": "English",
-                    "stream_url": "",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Willow Cricket",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willow",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Ten Sports",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=tensp",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Willow HD",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willowhd",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "CricLife 2",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=criclife2",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            ]
-        },
         {
             "Category": "Cricket",
             "Tour/Group name": "AUS vs NZ",
@@ -115,15 +64,15 @@
         },
         {
             "Category": "Cricket",
-            "Tour/Group name": "ODI Match",
-            "match name": "Nepal vs UAE",
-            "Team 1 Name": "Nepal",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/nepal/logo.webp",
-            "Team 2 Name": "UAE",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/uae/logo.webp",
-            "Start time": "2026-12-10T03:15:00.000Z",
-            "End time": "2026-12-10T06:45:00.000Z",
-            "Status": "UPCOMING",
+            "Tour/Group name": "T20 League",
+            "match name": "International League T20 ILT20",
+            "Team 1 Name": "International League T20 ILT20",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/international-league-t20-ilt20/logo.webp",
+            "Team 2 Name": "TBD",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
+            "Start time": "2026-12-10T14:30:00.000Z",
+            "End time": "2026-12-10T18:00:00.000Z",
+            "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -135,32 +84,30 @@
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "CricGo 3",
+                    "channel_name": "Willow Xtra",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=cricgo3",
+                    "stream_url": "https://playsza.st/player.php?id=willowextra",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            ]
-        },
-        {
-            "Category": "Cricket",
-            "Tour/Group name": "BAN vs SA",
-            "match name": "1st T20 Bangladesh vs South Africa",
-            "Team 1 Name": "Bangladesh",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/bangladesh/logo.webp",
-            "Team 2 Name": "South Africa",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa/logo.webp",
-            "Start time": "2026-12-10T16:00:00.000Z",
-            "End time": "2026-12-10T19:30:00.000Z",
-            "Status": "UPCOMING",
-            "referer": "https://crichd.top/",
-            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Channels": [
+                },
                 {
-                    "channel_name": "Channel HD",
+                    "channel_name": "Willow",
                     "channel_language": "English",
-                    "stream_url": "",
+                    "stream_url": "https://playsza.st/player.php?id=willowbuzz",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Ten Sports",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=tensp",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "CricLife 2",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=criclife2",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
