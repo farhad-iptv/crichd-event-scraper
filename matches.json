@@ -1,8 +1,8 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-19 10:28:38 PM (BD Time)",
-    "total_links": 27,
+    "last_updated": "2026-12-20 02:51:11 AM (BD Time)",
+    "total_links": 23,
     "matches": [
         {
             "Category": "Cricket",
@@ -12,9 +12,9 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/match-australia/logo.webp",
             "Team 2 Name": "New Zealand",
             "Team 2 Logo": "https://cdn.img4every1.org/team/new-zealand/logo.webp",
-            "Start time": "2026-12-17T00:30:00.000Z",
-            "End time": "2026-12-17T04:00:00.000Z",
-            "Status": "LIVE",
+            "Start time": "2026-12-20T00:30:00.000Z",
+            "End time": "2026-12-20T04:00:00.000Z",
+            "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -63,9 +63,9 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/big-bash-league-bbl-2026-27/logo.webp",
             "Team 2 Name": "TBD",
             "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-17T08:00:00.000Z",
-            "End time": "2026-12-17T11:30:00.000Z",
-            "Status": "LIVE",
+            "Start time": "2026-12-20T08:00:00.000Z",
+            "End time": "2026-12-20T11:30:00.000Z",
+            "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -107,9 +107,9 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/england/logo.webp",
             "Team 2 Name": "South Africa 1st Test",
             "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa-1st-test/logo.webp",
-            "Start time": "2026-12-17T08:00:00.000Z",
-            "End time": "2026-12-17T11:30:00.000Z",
-            "Status": "LIVE",
+            "Start time": "2026-12-20T08:00:00.000Z",
+            "End time": "2026-12-20T11:30:00.000Z",
+            "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -121,9 +121,9 @@
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "Willow Xtra",
+                    "channel_name": "Willow Cricket",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willowextra",
+                    "stream_url": "https://playsza.st/player.php?id=willow",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
@@ -131,6 +131,13 @@
                     "channel_name": "A Sports HD",
                     "channel_language": "English",
                     "stream_url": "https://playsza.st/player.php?id=asports",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow HD",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willowhd",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
@@ -158,9 +165,9 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/international-league-t20-ilt20/logo.webp",
             "Team 2 Name": "TBD",
             "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-17T14:30:00.000Z",
-            "End time": "2026-12-17T18:00:00.000Z",
-            "Status": "LIVE",
+            "Start time": "2026-12-20T14:30:00.000Z",
+            "End time": "2026-12-20T18:00:00.000Z",
+            "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -191,69 +198,11 @@
                     "stream_url": "https://playsza.st/player.php?id=criclife2",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            ]
-        },
-        {
-            "Category": "Cricket",
-            "Tour/Group name": "IND vs SL",
-            "match name": "3rd ODI India vs Sri Lanka",
-            "Team 1 Name": "India",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/india/logo.webp",
-            "Team 2 Name": "Sri Lanka",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/sri-lanka/logo.webp",
-            "Start time": "2026-12-19T08:30:00.000Z",
-            "End time": "2026-12-19T12:00:00.000Z",
-            "Status": "LIVE",
-            "referer": "https://crichd.top/",
-            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Channels": [
-                {
-                    "channel_name": "Channel HD",
-                    "channel_language": "English",
-                    "stream_url": "",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Willow Cricket",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willow",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Star Sports 2",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=starsp2",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Star Sports 2 Hindi",
-                    "channel_language": "Hindi",
-                    "stream_url": "https://playsza.st/player.php?id=starsp4",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Willow HD",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willowhd",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
                     "channel_name": "CricGo 2",
                     "channel_language": "English",
                     "stream_url": "https://playsza.st/player.php?id=cricgo2",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Star Sports 1 Tamil",
-                    "channel_language": "Tamil",
-                    "stream_url": "https://playsza.st/player.php?id=starsp1tam",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
@@ -292,6 +241,29 @@
             "Team 2 Logo": "https://cdn.img4every1.org/team/sri-lanka-2nd-t20/logo.webp",
             "Start time": "2026-12-24T13:30:00.000Z",
             "End time": "2026-12-24T17:00:00.000Z",
+            "Status": "UPCOMING",
+            "referer": "https://crichd.top/",
+            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Channels": [
+                {
+                    "channel_name": "Channel HD",
+                    "channel_language": "English",
+                    "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            ]
+        },
+        {
+            "Category": "Cricket",
+            "Tour/Group name": "IND vs SL",
+            "match name": "India vs Sri Lanka 3rd T20",
+            "Team 1 Name": "India",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/india/logo.webp",
+            "Team 2 Name": "Sri Lanka 3rd T20",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/sri-lanka-3rd-t20/logo.webp",
+            "Start time": "2026-12-27T13:30:00.000Z",
+            "End time": "2026-12-27T17:00:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
