@@ -1,8 +1,8 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-22 06:00:00 AM (BD Time)",
-    "total_links": 8,
+    "last_updated": "2026-12-22 12:24:10 PM (BD Time)",
+    "total_links": 15,
     "matches": [
         {
             "Category": "Cricket",
@@ -12,8 +12,8 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/big-bash-league-bbl-2026-27/logo.webp",
             "Team 2 Name": "TBD",
             "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-22T08:00:00.000Z",
-            "End time": "2026-12-22T11:30:00.000Z",
+            "Start time": "2026-12-21T08:00:00.000Z",
+            "End time": "2026-12-21T11:30:00.000Z",
             "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -63,8 +63,8 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/india/logo.webp",
             "Team 2 Name": "Sri Lanka T20",
             "Team 2 Logo": "https://cdn.img4every1.org/team/sri-lanka-t20/logo.webp",
-            "Start time": "2026-12-23T13:30:00.000Z",
-            "End time": "2026-12-23T17:00:00.000Z",
+            "Start time": "2026-12-22T13:30:00.000Z",
+            "End time": "2026-12-22T17:00:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -73,6 +73,55 @@
                     "channel_name": "Channel HD",
                     "channel_language": "English",
                     "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow Cricket",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willow",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Star Sports 1",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=starsp",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Star Sports Hindi",
+                    "channel_language": "Hindi",
+                    "stream_url": "https://playsza.st/player.php?id=starsp3",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow HD",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willowhd",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "CricLife 1",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=criclife1",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Star Sports 1 Tamil",
+                    "channel_language": "Tamil",
+                    "stream_url": "https://playsza.st/player.php?id=starsp1tam",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Star Sports 1 Telugu",
+                    "channel_language": "Telugu",
+                    "stream_url": "https://playsza.st/player.php?id=starsp1tel",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
