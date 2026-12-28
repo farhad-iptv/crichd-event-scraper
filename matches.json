@@ -1,8 +1,8 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-28 10:34:20 AM (BD Time)",
-    "total_links": 20,
+    "last_updated": "2026-12-28 09:29:13 PM (BD Time)",
+    "total_links": 18,
     "matches": [
         {
             "Category": "Cricket",
@@ -72,7 +72,7 @@
             "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
             "Start time": "2026-12-28T08:00:00.000Z",
             "End time": "2026-12-28T11:30:00.000Z",
-            "Status": "UPCOMING",
+            "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -116,7 +116,7 @@
             "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa-2nd-test/logo.webp",
             "Start time": "2026-12-28T08:00:00.000Z",
             "End time": "2026-12-28T11:30:00.000Z",
-            "Status": "UPCOMING",
+            "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -160,13 +160,13 @@
         {
             "Category": "Cricket",
             "Tour/Group name": "BBL T20",
-            "match name": "Adelaide Strikers vs Brisbane Heat",
-            "Team 1 Name": "Adelaide Strikers",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/adelaide-strikers/logo.webp",
-            "Team 2 Name": "Brisbane Heat",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/brisbane-heat/logo.webp",
-            "Start time": "2026-12-28T08:15:00.000Z",
-            "End time": "2026-12-28T11:45:00.000Z",
+            "match name": "Melbourne Stars vs Hobart Hurricanes",
+            "Team 1 Name": "Melbourne Stars",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/melbourne-stars/logo.webp",
+            "Team 2 Name": "Hobart Hurricanes",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/hobart-hurricanes/logo.webp",
+            "Start time": "2026-12-29T08:15:00.000Z",
+            "End time": "2026-12-29T11:45:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -177,25 +177,27 @@
                     "stream_url": "",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
+                }
+            ]
+        },
+        {
+            "Category": "Cricket",
+            "Tour/Group name": "Womens",
+            "match name": "India W vs South Africa W",
+            "Team 1 Name": "India W",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/india-w/logo.webp",
+            "Team 2 Name": "South Africa W",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa-w/logo.webp",
+            "Start time": "2026-12-29T16:00:00.000Z",
+            "End time": "2026-12-29T19:30:00.000Z",
+            "Status": "UPCOMING",
+            "referer": "https://crichd.top/",
+            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Channels": [
                 {
-                    "channel_name": "Willow Xtra",
+                    "channel_name": "Channel HD",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willowextra",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "CricGo 2",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=cricgo2",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Fox Cricket",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=fox501",
+                    "stream_url": "",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 }
@@ -204,13 +206,13 @@
         {
             "Category": "Cricket",
             "Tour/Group name": "BBL T20",
-            "match name": "Melbourne Stars vs Hobart Hurricanes",
-            "Team 1 Name": "Melbourne Stars",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/melbourne-stars/logo.webp",
-            "Team 2 Name": "Hobart Hurricanes",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/hobart-hurricanes/logo.webp",
-            "Start time": "2026-12-29T08:15:00.000Z",
-            "End time": "2026-12-29T11:45:00.000Z",
+            "match name": "Perth Scorchers vs Sydney Thunder",
+            "Team 1 Name": "Perth Scorchers",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/perth-scorchers/logo.webp",
+            "Team 2 Name": "Sydney Thunder",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/sydney-thunder/logo.webp",
+            "Start time": "2026-12-30T08:15:00.000Z",
+            "End time": "2026-12-30T11:45:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
