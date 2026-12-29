@@ -1,8 +1,8 @@
 {
     "playlist_name": "CricHD Live Sports Events",
     "owner": "Farhad Hossain",
-    "last_updated": "2026-12-29 08:29:05 PM (BD Time)",
-    "total_links": 22,
+    "last_updated": "2026-12-30 05:01:42 AM (BD Time)",
+    "total_links": 25,
     "matches": [
         {
             "Category": "Cricket",
@@ -12,8 +12,8 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/australia/logo.webp",
             "Team 2 Name": "New Zealand 3rd Test Match",
             "Team 2 Logo": "https://cdn.img4every1.org/team/new-zealand-3rd-test-match/logo.webp",
-            "Start time": "2026-12-27T23:00:00.000Z",
-            "End time": "2026-12-28T02:30:00.000Z",
+            "Start time": "2026-12-29T23:00:00.000Z",
+            "End time": "2026-12-30T02:30:00.000Z",
             "Status": "LIVE",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -70,53 +70,9 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/big-bash-league-bbl-2026-27/logo.webp",
             "Team 2 Name": "TBD",
             "Team 2 Logo": "https://cdn.img4every1.org/team/default/logo.webp",
-            "Start time": "2026-12-28T08:00:00.000Z",
-            "End time": "2026-12-28T11:30:00.000Z",
-            "Status": "LIVE",
-            "referer": "https://crichd.top/",
-            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-            "Channels": [
-                {
-                    "channel_name": "Channel HD",
-                    "channel_language": "English",
-                    "stream_url": "",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Willow Xtra",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=willowextra",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "CricGo 2",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=cricgo2",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                },
-                {
-                    "channel_name": "Fox Cricket",
-                    "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=fox501",
-                    "referer": "https://crichd.top/",
-                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            ]
-        },
-        {
-            "Category": "Cricket",
-            "Tour/Group name": "ENG vs SA",
-            "match name": "England vs South Africa 2nd Test",
-            "Team 1 Name": "England",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/england/logo.webp",
-            "Team 2 Name": "South Africa 2nd Test",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa-2nd-test/logo.webp",
-            "Start time": "2026-12-28T08:00:00.000Z",
-            "End time": "2026-12-28T11:30:00.000Z",
-            "Status": "LIVE",
+            "Start time": "2026-12-30T08:00:00.000Z",
+            "End time": "2026-12-30T11:30:00.000Z",
+            "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
             "Channels": [
@@ -135,9 +91,53 @@
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
                 {
-                    "channel_name": "A Sports HD",
+                    "channel_name": "Willow HD",
                     "channel_language": "English",
-                    "stream_url": "https://playsza.st/player.php?id=asports",
+                    "stream_url": "https://playsza.st/player.php?id=willowhd",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Fox Cricket",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=fox501",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Sky Cricket",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=crich2",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            ]
+        },
+        {
+            "Category": "Cricket",
+            "Tour/Group name": "BBL T20",
+            "match name": "Perth Scorchers vs Sydney Thunder",
+            "Team 1 Name": "Perth Scorchers",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/perth-scorchers/logo.webp",
+            "Team 2 Name": "Sydney Thunder",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/sydney-thunder/logo.webp",
+            "Start time": "2026-12-30T08:15:00.000Z",
+            "End time": "2026-12-30T11:45:00.000Z",
+            "Status": "UPCOMING",
+            "referer": "https://crichd.top/",
+            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Channels": [
+                {
+                    "channel_name": "Channel HD",
+                    "channel_language": "English",
+                    "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Willow Cricket",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=willow",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
@@ -145,6 +145,13 @@
                     "channel_name": "Willow HD",
                     "channel_language": "English",
                     "stream_url": "https://playsza.st/player.php?id=willowhd",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                },
+                {
+                    "channel_name": "Fox Cricket",
+                    "channel_language": "English",
+                    "stream_url": "https://playsza.st/player.php?id=fox501",
                     "referer": "https://crichd.top/",
                     "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
                 },
@@ -165,8 +172,8 @@
             "Team 1 Logo": "https://cdn.img4every1.org/team/india-w/logo.webp",
             "Team 2 Name": "South Africa W",
             "Team 2 Logo": "https://cdn.img4every1.org/team/south-africa-w/logo.webp",
-            "Start time": "2026-12-29T16:00:00.000Z",
-            "End time": "2026-12-29T19:30:00.000Z",
+            "Start time": "2026-12-30T16:00:00.000Z",
+            "End time": "2026-12-30T19:30:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -218,13 +225,59 @@
         {
             "Category": "Cricket",
             "Tour/Group name": "BBL T20",
-            "match name": "Perth Scorchers vs Sydney Thunder",
-            "Team 1 Name": "Perth Scorchers",
-            "Team 1 Logo": "https://cdn.img4every1.org/team/perth-scorchers/logo.webp",
-            "Team 2 Name": "Sydney Thunder",
-            "Team 2 Logo": "https://cdn.img4every1.org/team/sydney-thunder/logo.webp",
-            "Start time": "2026-12-30T08:15:00.000Z",
-            "End time": "2026-12-30T11:45:00.000Z",
+            "match name": "Adelaide Strikers vs Melbourne Stars",
+            "Team 1 Name": "Adelaide Strikers",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/adelaide-strikers/logo.webp",
+            "Team 2 Name": "Melbourne Stars",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/melbourne-stars/logo.webp",
+            "Start time": "2026-12-31T08:15:00.000Z",
+            "End time": "2026-12-31T11:45:00.000Z",
+            "Status": "UPCOMING",
+            "referer": "https://crichd.top/",
+            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Channels": [
+                {
+                    "channel_name": "Channel HD",
+                    "channel_language": "English",
+                    "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            ]
+        },
+        {
+            "Category": "Cricket",
+            "Tour/Group name": "BBL T20",
+            "match name": "Sydney Sixers vs Melbourne Renegades",
+            "Team 1 Name": "Sydney Sixers",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/sydney-sixers/logo.webp",
+            "Team 2 Name": "Melbourne Renegades",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/melbourne-renegades/logo.webp",
+            "Start time": "2027-01-01T05:00:00.000Z",
+            "End time": "2027-01-01T08:30:00.000Z",
+            "Status": "UPCOMING",
+            "referer": "https://crichd.top/",
+            "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Channels": [
+                {
+                    "channel_name": "Channel HD",
+                    "channel_language": "English",
+                    "stream_url": "",
+                    "referer": "https://crichd.top/",
+                    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+                }
+            ]
+        },
+        {
+            "Category": "Cricket",
+            "Tour/Group name": "BBL T20",
+            "match name": "Hobart Hurricanes vs Brisbane Heat",
+            "Team 1 Name": "Hobart Hurricanes",
+            "Team 1 Logo": "https://cdn.img4every1.org/team/hobart-hurricanes/logo.webp",
+            "Team 2 Name": "Brisbane Heat",
+            "Team 2 Logo": "https://cdn.img4every1.org/team/brisbane-heat/logo.webp",
+            "Start time": "2027-01-01T08:15:00.000Z",
+            "End time": "2027-01-01T11:45:00.000Z",
             "Status": "UPCOMING",
             "referer": "https://crichd.top/",
             "User agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
